@@ -1,0 +1,13 @@
+/* منع تحديد النصوص عند الضغط المتكرر */
+* { -webkit-tap-highlight-color: transparent; user-select: none; }
+
+/* تأثير الضغط على الكروت */
+.grid-card:active, .juice-card:active, .coffee-item:active {
+    transform: scale(0.96) !important;
+    transition: 0.1s;
+}
+
+/* أنميشن أيقونة السلة */
+.cart-dot, .count-badge {
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
